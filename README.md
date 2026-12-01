@@ -68,12 +68,8 @@ Abrir `http://localhost:5173` en un navegador de escritorio con WebGL 2 y pulsar
 
 Video de demostración: **[COMPLETAR: enlace al video]**
 
-## Uso de herramientas de IA
-
-El código, las pruebas y el texto base de la documentación se generaron con **Claude Code** (Anthropic) bajo la dirección del alumno: Claude Opus para planeación y diseño, Claude Sonnet para implementación y redacción, y Claude Haiku para lectura e inventario de archivos. El alumno concibió el tema, eligió las tecnologías, dirigió cada etapa, revisó los resultados y probó el juego. El detalle está en la sección "Uso de Herramientas de IA" del documento técnico (`docs/documento/`).
-
-Se usó **Claude Code** (Anthropic) como asistente de programación para generar la estructura inicial del proyecto y del Acto 3. Todo el código debe ser revisado y comprendido por el integrante antes de entregarse.
 
 ## Créditos y atribución
 
 Proyecto de fans, académico y sin fines de lucro, basado en la serie *Un Show Más* (*Regular Show*) de J.G. Quintel y Cartoon Network. Los personajes, modelos y sonidos del juego son creaciones originales hechas con primitivas y síntesis de audio; no se usan recursos extraídos de la serie. Todos los derechos de la serie pertenecen a sus propietarios.
+
