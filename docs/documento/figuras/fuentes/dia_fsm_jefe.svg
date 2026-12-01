@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1020" viewBox="0 0 1800 1020"><rect width="100%" height="100%" fill="#ffffff"/><defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#4a5560"/></marker>
+<marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#b3314f"/></marker>
+<marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#8a949c"/></marker>
+<marker id="o" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M1 1 L11 6 L1 11" fill="none" stroke="#4a5560" stroke-width="1.6"/></marker>
+</defs><text x="900" y="46" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#1f2933" text-anchor="middle"><tspan x="900" dy="0">Máquina de estados de El Martillo (src/boss/BossBrain.js)</tspan></text>
+<text x="900" y="78" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="900" dy="0">Lógica pura sin Three.js; el cuerpo 3D lee state, phase y stateTime y reacciona a los eventos de drainEvents()</tspan></text>
+<rect x="420" y="130" width="1210" height="640" rx="18" fill="#fafbfc" stroke="#9aa5ae" stroke-width="2" stroke-dasharray="9 6" opacity="1"/>
+<text x="440" y="160" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#5b6770" text-anchor="start"><tspan x="440" dy="0">Estados activos (un mueble los aturde)</tspan></text>
+<rect x="50" y="405" width="230" height="90" rx="12" fill="#eef0f2" stroke="#5b6770" stroke-width="2.2" opacity="1"/>
+<text x="165" y="446.64000000000004" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#1f2933" text-anchor="middle"><tspan x="165" dy="0">idle</tspan></text>
+<text x="165" y="475.14000000000004" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="165" dy="0">jefe dormido (intro)</tspan></text>
+<rect x="470" y="405" width="230" height="90" rx="12" fill="#e4eefb" stroke="#2d5fa8" stroke-width="2.2" opacity="1"/>
+<text x="585" y="446.64000000000004" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#1f2933" text-anchor="middle"><tspan x="585" dy="0">chase</tspan></text>
+<text x="585" y="475.14000000000004" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="585" dy="0">persigue al jugador</tspan></text>
+<rect x="930" y="170" width="270" height="100" rx="12" fill="#fde6ea" stroke="#b3314f" stroke-width="2.2" opacity="1"/>
+<text x="1065" y="217.94" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#1f2933" text-anchor="middle"><tspan x="1065" dy="0">slam</tspan></text>
+<text x="1065" y="243.83999999999997" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="1065" dy="0">martillazo · preparación 1.1 s · total 1.9 s</tspan></text>
+<rect x="930" y="400" width="270" height="100" rx="12" fill="#fde6ea" stroke="#b3314f" stroke-width="2.2" opacity="1"/>
+<text x="1065" y="447.94" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#1f2933" text-anchor="middle"><tspan x="1065" dy="0">energyBall</tspan></text>
+<text x="1065" y="473.84" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="1065" dy="0">bola de energía · 0.9 s · total 1.6 s</tspan></text>
+<rect x="930" y="630" width="270" height="100" rx="12" fill="#fde6ea" stroke="#b3314f" stroke-width="2.2" opacity="1"/>
+<text x="1065" y="677.9399999999999" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#1f2933" text-anchor="middle"><tspan x="1065" dy="0">sweep</tspan></text>
+<text x="1065" y="703.84" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="1065" dy="0">barrido · preparación 0.7 s · total 1.2 s</tspan></text>
+<rect x="1380" y="405" width="230" height="90" rx="12" fill="#fff3d6" stroke="#b9770e" stroke-width="2.2" opacity="1"/>
+<text x="1495" y="446.64000000000004" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#1f2933" text-anchor="middle"><tspan x="1495" dy="0">recover</tspan></text>
+<text x="1495" y="475.14000000000004" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="1495" dy="0">indefenso 2.2 s ÷ velocidad</tspan></text>
+<rect x="560" y="850" width="260" height="96" rx="12" fill="#eee8fb" stroke="#6a4fb3" stroke-width="2.2" opacity="1"/>
+<text x="690" y="894.64" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#1f2933" text-anchor="middle"><tspan x="690" dy="0">stunned</tspan></text>
+<text x="690" y="923.14" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="690" dy="0">aturdido 1.8 s</tspan></text>
+<rect x="1330" y="850" width="260" height="96" rx="12" fill="#eef0f2" stroke="#5b6770" stroke-width="4" opacity="1"/>
+<text x="1460" y="894.64" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#1f2933" text-anchor="middle"><tspan x="1460" dy="0">dead</tspan></text>
+<text x="1460" y="923.14" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="1460" dy="0">el holograma estalla</tspan></text>
+<path d="M280 450 L470 450" fill="none" stroke="#4a5560" stroke-width="2.2" marker-end="url(#a)"/>
+<rect x="347.6" y="415.75" width="54.800000000000004" height="24.75" rx="4" fill="#ffffffee"/>
+<text x="375" y="432" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#1f2933" text-anchor="middle"><tspan x="375" dy="0">wake()</tspan></text>
+<path d="M700 440 L800 440 L800 220 L930 220" fill="none" stroke="#4a5560" stroke-width="2.2" marker-end="url(#a)"/>
+<path d="M700 450 L930 450" fill="none" stroke="#4a5560" stroke-width="2.2" marker-end="url(#a)"/>
+<path d="M700 460 L800 460 L800 680 L930 680" fill="none" stroke="#4a5560" stroke-width="2.2" marker-end="url(#a)"/>
+<rect x="815" y="314.7" width="160.88" height="41" rx="4" fill="#ffffffee"/>
+<text x="815" y="330" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#1f2933" text-anchor="start"><tspan x="815" dy="0">enfriamiento ≤ 0</tspan><tspan x="815" dy="17.5">pickAttack(distancia)</tspan></text>
+<path d="M1200 220 L1290 220 L1290 430 L1380 430" fill="none" stroke="#4a5560" stroke-width="2.2" marker-end="url(#a)"/>
+<path d="M1200 450 L1380 450" fill="none" stroke="#4a5560" stroke-width="2.2" marker-end="url(#a)"/>
+<path d="M1200 680 L1290 680 L1290 470 L1380 470" fill="none" stroke="#4a5560" stroke-width="2.2" marker-end="url(#a)"/>
+<rect x="1300" y="314.7" width="168.16" height="58.5" rx="4" fill="#ffffffee"/>
+<text x="1300" y="330" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#1f2933" text-anchor="start"><tspan x="1300" dy="0">tiempo ≥ total</tspan><tspan x="1300" dy="17.5">(el evento sale al</tspan><tspan x="1300" dy="17.5">acabar la preparación)</tspan></text>
+<path d="M1495 495 L1495 580 L585 580 L585 495" fill="none" stroke="#4a5560" stroke-width="2.2" marker-end="url(#a)"/>
+<rect x="747.4" y="555.75" width="585.2" height="24.75" rx="4" fill="#ffffffee"/>
+<text x="1040" y="572" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#1f2933" text-anchor="middle"><tspan x="1040" dy="0">tiempo ≥ 2.2 s ÷ velocidadDeFase  (enfriamiento = 3.6 s ÷ velocidadDeFase)</tspan></text>
+<path d="M690 770 L690 850" fill="none" stroke="#6a4fb3" stroke-width="2.2" marker-end="url(#a)"/>
+<rect x="706" y="795.75" width="265.40000000000003" height="24.75" rx="4" fill="#ffffffee"/>
+<text x="706" y="812" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#6a4fb3" text-anchor="start"><tspan x="706" dy="0">takeDamage(mueble), sin inmunidad</tspan></text>
+<path d="M560 898 L470 898 L470 540 L510 540 L510 495" fill="none" stroke="#6a4fb3" stroke-width="2.2" marker-end="url(#a)"/>
+<rect x="482" y="634.7" width="146.32" height="41" rx="4" fill="#ffffffee"/>
+<text x="482" y="650" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#6a4fb3" text-anchor="start"><tspan x="482" dy="0">tiempo ≥ 1.8 s</tspan><tspan x="482" dy="17.5">(+3 s de inmunidad)</tspan></text>
+<path d="M1460 770 L1460 850" fill="none" stroke="#b3314f" stroke-width="2.2" marker-end="url(#r)"/>
+<rect x="1476" y="795.75" width="70.4" height="24.75" rx="4" fill="#ffffffee"/>
+<text x="1476" y="812" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#b3314f" text-anchor="start"><tspan x="1476" dy="0">vida = 0</tspan></text>
+<rect x="50" y="540" width="360" height="160" rx="8" fill="#fff" stroke="#c5ccd3" stroke-width="1.5" opacity="1"/>
+<text x="66" y="568" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#1f2933" text-anchor="start"><tspan x="66" dy="0">Fases (vida máxima 300)</tspan></text>
+<text x="66" y="596" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14.5" font-weight="400" fill="#1f2933" text-anchor="start"><tspan x="66" dy="0">Fase 1: vida &gt; 66 %, velocidad ×1</tspan><tspan x="66" dy="21.75">Fase 2: ≤ 66 %, ×1.25, llegan los amigos</tspan><tspan x="66" dy="21.75">Fase 3: ≤ 33 %, ×1.55, bolas triples</tspan><tspan x="66" dy="21.75">y la casa parpadea (evento «phase»)</tspan></text>
+<rect x="50" y="720" width="360" height="200" rx="8" fill="#fff" stroke="#c5ccd3" stroke-width="1.5" opacity="1"/>
+<text x="66" y="748" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#1f2933" text-anchor="start"><tspan x="66" dy="0">pickAttack según distancia</tspan></text>
+<text x="66" y="776" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14.5" font-weight="400" fill="#1f2933" text-anchor="start"><tspan x="66" dy="0">&lt; 5 m: 55 % barrido, 45 % martillazo</tspan><tspan x="66" dy="21.75">5 a 12 m: 45 % martillazo, 55 % bola</tspan><tspan x="66" dy="21.75">&gt; 12 m: 80 % bola, 20 % martillazo</tspan></text>
+<text x="66" y="866" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13.5" font-weight="400" fill="#5b6770" text-anchor="start"><tspan x="66" dy="0">La preparación se telegrafía con un</tspan><tspan x="66" dy="16.875">círculo rojo en el piso.</tspan></text></svg>

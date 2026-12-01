@@ -1,0 +1,23 @@
+# Dependencias y compilación
+node_modules/
+dist/
+coverage/
+.vite/
+
+# Registros
+*.log
+npm-debug.log*
+
+# Sistema operativo y editores
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+
+# Archivos temporales de Office
+~$*
+
+# Configuración local de Claude Code
+.claude/settings.local.json

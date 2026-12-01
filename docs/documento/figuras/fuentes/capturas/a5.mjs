@@ -1,0 +1,22 @@
+import { open, shot } from './lib.mjs';
+const { browser, page } = await open();
+const W = ms => page.waitForTimeout(ms);
+const ev = (f, a) => page.evaluate(f, a);
+await ev(() => window.__game.enterScene('act2'));
+await W(1200);
+await ev(([cx, cz]) => {
+  const s = window.__game.scene;
+  s.dayCycle.time = 0.05; s.progress.step = 0;
+  const groups = [s.player.group, s.cast.rigby.group, ...['skips','papaleta','musculoso','fantasmin','benson','jimmy'].map(id => s.cast.npcs.find(n=>n.id===id).group)];
+  const n = groups.length, gap = 1.45;
+  groups.forEach((g, i) => { g.position.set(cx + (i - (n-1)/2) * gap, 0, cz); g.rotation.y = 0; g.visible = true; });
+  s.player.body.position.x = groups[0].position.x; s.player.body.position.z = cz;
+  s.cast.rigby.body.position.x = groups[1].position.x; s.cast.rigby.body.position.z = cz;
+  s.paused = true;
+  s.camera.position.set(cx - 2.2, 1.7, cz + 7.2); document.getElementById('ui').style.display='none';
+  s.camera.lookAt(cx, 1.1, cz);
+  s.hud?.hide?.();
+}, [20, 26]);
+await W(1500);
+await shot(page, 'cap_personajes.png');
+await browser.close();

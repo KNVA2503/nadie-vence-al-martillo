@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1130" viewBox="0 0 1800 1130"><rect width="100%" height="100%" fill="#ffffff"/><defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#4a5560"/></marker>
+<marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#b3314f"/></marker>
+<marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#8a949c"/></marker>
+<marker id="o" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M1 1 L11 6 L1 11" fill="none" stroke="#4a5560" stroke-width="1.6"/></marker>
+</defs><path d="M900 174 L900 250" fill="none" stroke="#4a5560" stroke-width="2.2" marker-end="url(#a)"/>
+<path d="M780 142 L40 142 L40 620 L90 620" fill="none" stroke="#4a5560" stroke-width="2.2" marker-end="url(#a)"/>
+<path d="M255 440 L255 560" fill="none" stroke="#4a5560" stroke-width="2.2" marker-end="url(#a)"/>
+<path d="M670 440 L670 560" fill="none" stroke="#4a5560" stroke-width="2.2" marker-end="url(#a)"/>
+<path d="M1090 440 L1090 560" fill="none" stroke="#4a5560" stroke-width="2.2" marker-end="url(#a)"/>
+<path d="M1535 440 L1535 560" fill="none" stroke="#4a5560" stroke-width="2.2" marker-end="url(#a)"/>
+<path d="M850 440 L850 800" fill="none" stroke="#7b8791" stroke-width="2" marker-end="url(#g)"/>
+<path d="M60 440 L60 1040 L90 1040" fill="none" stroke="#7b8791" stroke-width="2" marker-end="url(#g)"/>
+<path d="M1740 440 L1740 1040 L1710 1040" fill="none" stroke="#7b8791" stroke-width="2" marker-end="url(#g)"/>
+<path d="M890 440 L890 990" fill="none" stroke="#7b8791" stroke-width="2" marker-end="url(#g)"/>
+<path d="M420 620 L520 620" fill="none" stroke="#4a5560" stroke-width="2.2" marker-end="url(#a)"/>
+<path d="M330 680 L330 960 L740 960 L740 990" fill="none" stroke="#7b8791" stroke-width="2" marker-end="url(#g)"/>
+<path d="M400 680 L400 720 L1400 720 L1400 990" fill="none" stroke="#7b8791" stroke-width="2" marker-end="url(#g)"/>
+<path d="M960 680 L960 740 L760 740 L760 800" fill="none" stroke="#4a5560" stroke-width="2.2" marker-end="url(#a)"/>
+<path d="M1000 680 L1000 770 L360 770 L360 990" fill="none" stroke="#7b8791" stroke-width="2" marker-end="url(#g)"/>
+<path d="M1060 680 L1060 990" fill="none" stroke="#7b8791" stroke-width="2" marker-end="url(#g)"/>
+<path d="M1230 680 L1230 860 L1550 860 L1550 990" fill="none" stroke="#7b8791" stroke-width="2" marker-end="url(#g)"/>
+<path d="M1450 680 L1450 750 L1100 750 L1100 990" fill="none" stroke="#7b8791" stroke-width="2" marker-end="url(#g)"/>
+<path d="M440 920 L440 990" fill="none" stroke="#4a5560" stroke-width="2.2" marker-end="url(#a)"/>
+<path d="M800 920 L800 990" fill="none" stroke="#4a5560" stroke-width="2.2" marker-end="url(#a)"/>
+<path d="M860 920 L860 950 L1380 950 L1380 990" fill="none" stroke="#4a5560" stroke-width="2.2" marker-end="url(#a)"/><text x="900" y="48" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#1f2933" text-anchor="middle"><tspan x="900" dy="0">Arquitectura de módulos de src/ y sus dependencias</tspan></text>
+<text x="900" y="80" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="900" dy="0">Una flecha A → B indica que algún archivo de A importa algo de B (derivado de los import del código)</tspan></text>
+<rect x="780" y="110" width="240" height="64" rx="12" fill="#eef0f2" stroke="#5b6770" stroke-width="2.2" opacity="1"/>
+<text x="900" y="138.64" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#1f2933" text-anchor="middle"><tspan x="900" dy="0">main.js</tspan></text>
+<text x="900" y="167.14" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="900" dy="0">punto de entrada</tspan></text>
+<rect x="90" y="250" width="1620" height="190" rx="14" fill="#eee8fb" stroke="#6a4fb3" stroke-width="2.4" opacity="1"/>
+<text x="116" y="284" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#1f2933" text-anchor="start"><tspan x="116" dy="0">scenes/  (55 archivos, 5 688 líneas)</tspan></text>
+<text x="116" y="310" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#5b6770" text-anchor="start"><tspan x="116" dy="0">Cada escena implementa enter() / update(dt) / exit()</tspan></text>
+<rect x="116" y="335" width="290" height="80" rx="12" fill="#ffffff" stroke="#6a4fb3" stroke-width="2.2" opacity="1"/>
+<text x="261" y="371.65" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#1f2933" text-anchor="middle"><tspan x="261" dy="0">MenuScene</tspan></text>
+<text x="261" y="398.15" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="261" dy="0">subcarpeta menu/</tspan></text>
+<rect x="432" y="335" width="290" height="80" rx="12" fill="#ffffff" stroke="#6a4fb3" stroke-width="2.2" opacity="1"/>
+<text x="577" y="371.65" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#1f2933" text-anchor="middle"><tspan x="577" dy="0">Act1Arcade</tspan></text>
+<text x="577" y="398.15" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="577" dy="0">subcarpeta act1/</tspan></text>
+<rect x="748" y="335" width="290" height="80" rx="12" fill="#ffffff" stroke="#6a4fb3" stroke-width="2.2" opacity="1"/>
+<text x="893" y="371.65" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#1f2933" text-anchor="middle"><tspan x="893" dy="0">Act2Park</tspan></text>
+<text x="893" y="398.15" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="893" dy="0">subcarpeta act2/</tspan></text>
+<rect x="1064" y="335" width="290" height="80" rx="12" fill="#ffffff" stroke="#6a4fb3" stroke-width="2.2" opacity="1"/>
+<text x="1209" y="371.65" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#1f2933" text-anchor="middle"><tspan x="1209" dy="0">Act3Living</tspan></text>
+<text x="1209" y="398.15" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="1209" dy="0">subcarpeta act3/</tspan></text>
+<rect x="1380" y="335" width="290" height="80" rx="12" fill="#ffffff" stroke="#6a4fb3" stroke-width="2.2" opacity="1"/>
+<text x="1525" y="371.65" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#1f2933" text-anchor="middle"><tspan x="1525" dy="0">EndingScene</tspan></text>
+<text x="1525" y="398.15" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="1525" dy="0">subcarpeta ending/</tspan></text>
+<rect x="90" y="560" width="330" height="120" rx="12" fill="#e0f4f1" stroke="#1f8a7d" stroke-width="2.2" opacity="1"/>
+<text x="255" y="597.79" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#1f2933" text-anchor="middle"><tspan x="255" dy="0">core/</tspan></text>
+<text x="255" y="624.99" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="255" dy="0">Game (bucle), Input, Audio, Music,</tspan></text>
+<text x="255" y="644.49" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="255" dy="0">Progress, Objective, TimeOfDay</tspan></text>
+<text x="255" y="663.99" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="255" dy="0">9 archivos, 1 007 líneas</tspan></text>
+<rect x="520" y="560" width="300" height="120" rx="12" fill="#fff3d6" stroke="#b9770e" stroke-width="2.2" opacity="1"/>
+<text x="670" y="597.79" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#1f2933" text-anchor="middle"><tspan x="670" dy="0">ui/</tspan></text>
+<text x="670" y="624.99" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="670" dy="0">HUD, Dialogue, PauseMenu,</tspan></text>
+<text x="670" y="644.49" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="670" dy="0">ObjectiveHUD, Transition</tspan></text>
+<text x="670" y="663.99" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="670" dy="0">5 archivos, 346 líneas</tspan></text>
+<rect x="920" y="560" width="340" height="120" rx="12" fill="#fde6ea" stroke="#b3314f" stroke-width="2.2" opacity="1"/>
+<text x="1090" y="597.79" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#1f2933" text-anchor="middle"><tspan x="1090" dy="0">boss/</tspan></text>
+<text x="1090" y="624.99" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="1090" dy="0">MartilloBoss, BossBrain (FSM),</tspan></text>
+<text x="1090" y="644.49" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="1090" dy="0">EnergyBall, Shockwave, decals</tspan></text>
+<text x="1090" y="663.99" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="1090" dy="0">6 archivos, 857 líneas</tspan></text>
+<rect x="1360" y="560" width="350" height="120" rx="12" fill="#e6f5e1" stroke="#3f8a2e" stroke-width="2.2" opacity="1"/>
+<text x="1535" y="597.79" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#1f2933" text-anchor="middle"><tspan x="1535" dy="0">fx/</tspan></text>
+<text x="1535" y="624.99" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="1535" dy="0">ParticleSystem (GPU), CameraShake,</tspan></text>
+<text x="1535" y="644.49" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="1535" dy="0">CameraPath, ThrowArc, Easing</tspan></text>
+<text x="1535" y="663.99" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="1535" dy="0">5 archivos, 238 líneas</tspan></text>
+<rect x="380" y="800" width="500" height="120" rx="12" fill="#e4eefb" stroke="#2d5fa8" stroke-width="2.2" opacity="1"/>
+<text x="630" y="837.79" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#1f2933" text-anchor="middle"><tspan x="630" dy="0">entities/</tspan></text>
+<text x="630" y="864.99" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="630" dy="0">Player, Companion, NPC, FollowCamera, CarryController,</tspan></text>
+<text x="630" y="884.49" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="630" dy="0">ThrowableProp, PropField, modelos de personajes y muebles</tspan></text>
+<text x="630" y="903.99" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="630" dy="0">21 archivos, 2 179 líneas</tspan></text>
+<rect x="90" y="990" width="380" height="110" rx="12" fill="#eef0f2" stroke="#5b6770" stroke-width="2.2" opacity="1"/>
+<text x="280" y="1032.54" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#1f2933" text-anchor="middle"><tspan x="280" dy="0">physics/</tspan></text>
+<text x="280" y="1059.74" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="280" dy="0">Collision (AABB, esfera, cápsula, rayo),</tspan></text>
+<text x="280" y="1079.24" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="280" dy="0">Body, Trajectory · 3 archivos, 282 líneas</tspan></text>
+<rect x="700" y="990" width="420" height="110" rx="12" fill="#e4eefb" stroke="#2d5fa8" stroke-width="2.2" opacity="1"/>
+<text x="910" y="1032.54" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#1f2933" text-anchor="middle"><tspan x="910" dy="0">render/</tspan></text>
+<text x="910" y="1059.74" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="910" dy="0">Renderer (EffectComposer), pases propios,</tspan></text>
+<text x="910" y="1079.24" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="910" dy="0">shaders GLSL, Minimap · 14 archivos, 846 líneas</tspan></text>
+<rect x="1350" y="990" width="360" height="110" rx="12" fill="#fff3d6" stroke="#b9770e" stroke-width="2.2" opacity="1"/>
+<text x="1530" y="1032.54" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#1f2933" text-anchor="middle"><tspan x="1530" dy="0">data/</tspan></text>
+<text x="1530" y="1059.74" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="1530" dy="0">diálogos, parámetros del jefe,</tspan></text>
+<text x="1530" y="1079.24" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="1530" dy="0">pistas musicales, muebles · 4 archivos</tspan></text>
+<rect x="1170" y="100" width="540" height="130" rx="8" fill="#fff" stroke="#c5ccd3" stroke-width="1.5" opacity="1"/>
+<text x="1190" y="128" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#1f2933" text-anchor="start"><tspan x="1190" dy="0">Lectura del diagrama</tspan></text>
+<path d="M1190 152 L1260 152" fill="none" stroke="#4a5560" stroke-width="2.2" marker-end="url(#a)"/>
+<text x="1272" y="158" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#5b6770" text-anchor="start"><tspan x="1272" dy="0">dependencia entre capas contiguas</tspan></text>
+<path d="M1190 182 L1260 182" fill="none" stroke="#7b8791" stroke-width="2" marker-end="url(#g)"/>
+<text x="1272" y="188" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#5b6770" text-anchor="start"><tspan x="1272" dy="0">dependencia que salta capas</tspan></text>
+<text x="1190" y="214" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#5b6770" text-anchor="start"><tspan x="1190" dy="0">ui/, render/, physics/ y data/ no importan otros módulos del proyecto.</tspan></text></svg>

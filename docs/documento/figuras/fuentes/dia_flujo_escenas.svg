@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1000" viewBox="0 0 1800 1000"><rect width="100%" height="100%" fill="#ffffff"/><defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#4a5560"/></marker>
+<marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#b3314f"/></marker>
+<marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#8a949c"/></marker>
+<marker id="o" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M1 1 L11 6 L1 11" fill="none" stroke="#4a5560" stroke-width="1.6"/></marker>
+</defs><text x="900" y="46" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#1f2933" text-anchor="middle"><tspan x="900" dy="0">Flujo de escenas del juego (Game.switchScene)</tspan></text>
+<text x="900" y="78" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="900" dy="0">Cada rectángulo es una escena registrada en main.js; dentro se listan los modos internos de su máquina de estados</tspan></text>
+<rect x="55" y="180" width="250" height="210" rx="16" fill="#eef0f2" stroke="#5b6770" stroke-width="2.6" opacity="1"/>
+<text x="180" y="220" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#1f2933" text-anchor="middle"><tspan x="180" dy="0">Menú</tspan></text>
+<text x="180" y="248" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#5b6770" text-anchor="middle" font-style="italic"><tspan x="180" dy="0">MenuScene</tspan></text>
+<text x="180" y="284" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#1f2933" text-anchor="middle"><tspan x="180" dy="0">Jugar</tspan><tspan x="180" dy="20.25">Elegir acto</tspan></text>
+<rect x="415" y="180" width="250" height="210" rx="16" fill="#eee8fb" stroke="#6a4fb3" stroke-width="2.6" opacity="1"/>
+<text x="540" y="220" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#1f2933" text-anchor="middle"><tspan x="540" dy="0">Acto 1</tspan></text>
+<text x="540" y="248" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#5b6770" text-anchor="middle" font-style="italic"><tspan x="540" dy="0">Act1Arcade</tspan></text>
+<text x="540" y="284" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#1f2933" text-anchor="middle"><tspan x="540" dy="0">couch → dolly → cut → play</tspan><tspan x="540" dy="20.25">freeze → glitch → blackout</tspan><tspan x="540" dy="20.25">pullback → shout</tspan></text>
+<rect x="775" y="180" width="250" height="210" rx="16" fill="#e6f5e1" stroke="#3f8a2e" stroke-width="2.6" opacity="1"/>
+<text x="900" y="220" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#1f2933" text-anchor="middle"><tspan x="900" dy="0">Acto 2</tspan></text>
+<text x="900" y="248" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#5b6770" text-anchor="middle" font-style="italic"><tspan x="900" dy="0">Act2Park</tspan></text>
+<text x="900" y="284" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#1f2933" text-anchor="middle"><tspan x="900" dy="0">play → assembly</tspan><tspan x="900" dy="20.25">ready → unpausing</tspan></text>
+<rect x="1135" y="180" width="250" height="210" rx="16" fill="#fde6ea" stroke="#b3314f" stroke-width="2.6" opacity="1"/>
+<text x="1260" y="220" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#1f2933" text-anchor="middle"><tspan x="1260" dy="0">Acto 3</tspan></text>
+<text x="1260" y="248" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#5b6770" text-anchor="middle" font-style="italic"><tspan x="1260" dy="0">Act3Living</tspan></text>
+<text x="1260" y="284" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#1f2933" text-anchor="middle"><tspan x="1260" dy="0">intro → fight</tspan><tspan x="1260" dy="20.25">victory | lost</tspan></text>
+<rect x="1495" y="180" width="250" height="210" rx="16" fill="#fff3d6" stroke="#b9770e" stroke-width="2.6" opacity="1"/>
+<text x="1620" y="220" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#1f2933" text-anchor="middle"><tspan x="1620" dy="0">Final</tspan></text>
+<text x="1620" y="248" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#5b6770" text-anchor="middle" font-style="italic"><tspan x="1620" dy="0">EndingScene</tspan></text>
+<text x="1620" y="284" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#1f2933" text-anchor="middle"><tspan x="1620" dy="0">diálogo de Benson</tspan><tspan x="1620" dy="20.25">créditos → botón «Fin»</tspan></text>
+<path d="M305 265 L415 265" fill="none" stroke="#4a5560" stroke-width="2.2" marker-end="url(#a)"/>
+<text x="360" y="237" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14.5" font-weight="400" fill="#1f2933" text-anchor="middle"><tspan x="360" dy="0">Jugar</tspan></text>
+<path d="M665 265 L775 265" fill="none" stroke="#4a5560" stroke-width="2.2" marker-end="url(#a)"/>
+<text x="720" y="237" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14.5" font-weight="400" fill="#1f2933" text-anchor="middle"><tspan x="720" dy="0">fundido «tv»</tspan></text>
+<text x="720" y="281" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="720" dy="0">tras shout</tspan></text>
+<path d="M1025 265 L1135 265" fill="none" stroke="#4a5560" stroke-width="2.2" marker-end="url(#a)"/>
+<text x="1080" y="237" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14.5" font-weight="400" fill="#1f2933" text-anchor="middle"><tspan x="1080" dy="0">fundido</tspan></text>
+<text x="1080" y="281" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="1080" dy="0">tras unpausing</tspan></text>
+<path d="M1385 265 L1495 265" fill="none" stroke="#4a5560" stroke-width="2.2" marker-end="url(#a)"/>
+<text x="1440" y="237" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14.5" font-weight="400" fill="#1f2933" text-anchor="middle"><tspan x="1440" dy="0">fundido</tspan></text>
+<text x="1440" y="281" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="1440" dy="0">tras victory</tspan></text>
+<path d="M1620 390 L1620 480 L180 480 L180 390" fill="none" stroke="#3f8a2e" stroke-width="2.2" marker-end="url(#a)"/>
+<rect x="758.72" y="454.8" width="282.56" height="26" rx="4" fill="#ffffffee"/>
+<text x="900" y="472" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#1f2933" text-anchor="middle"><tspan x="900" dy="0">botón «Fin» (EndingScene.showFin)</tspan></text>
+<path d="M125 180 L125 120 L550 120 L550 180" fill="none" stroke="#2d5fa8" stroke-width="2.2" marker-end="url(#a)"/>
+<path d="M550 120 L910 120 L910 180" fill="none" stroke="#2d5fa8" stroke-width="2.2" marker-end="url(#a)"/>
+<path d="M910 120 L1270 120 L1270 180" fill="none" stroke="#2d5fa8" stroke-width="2.2" marker-end="url(#a)"/>
+<rect x="704.64" y="94.8" width="390.72" height="26" rx="4" fill="#ffffffee"/>
+<text x="900" y="112" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#2d5fa8" text-anchor="middle"><tspan x="900" dy="0">«Elegir acto»: entrada directa a Acto 1, 2 o 3</tspan></text>
+<rect x="1115" y="540" width="310" height="84" rx="12" fill="#fff" stroke="#b3314f" stroke-width="2" opacity="1"/>
+<text x="1270" y="574" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#1f2933" text-anchor="middle"><tspan x="1270" dy="0">¡Derrotado! (modo lost)</tspan></text>
+<text x="1270" y="602" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="1270" dy="0">Reintentar · Menú principal</tspan></text>
+<path d="M1270 390 L1270 540" fill="none" stroke="#b3314f" stroke-width="2.2" marker-end="url(#r)"/>
+<rect x="1285" y="454.7" width="66.24000000000001" height="23.5" rx="4" fill="#ffffffee"/>
+<text x="1285" y="470" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#b3314f" text-anchor="start"><tspan x="1285" dy="0">vida = 0</tspan></text>
+<path d="M1425 582 L1443 582 L1443 370 L1385 370" fill="none" stroke="#b3314f" stroke-width="2.2" marker-end="url(#r)"/>
+<rect x="1455" y="510.70000000000005" width="131.76" height="41" rx="4" fill="#ffffffee"/>
+<text x="1455" y="526" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#b3314f" text-anchor="start"><tspan x="1455" dy="0">Reintentar:</tspan><tspan x="1455" dy="17.5">switchScene(act3)</tspan></text>
+<path d="M1115 582 L190 582 L190 390" fill="none" stroke="#b3314f" stroke-width="2.2" marker-end="url(#r)"/>
+<rect x="637.76" y="558.7" width="124.48" height="23.5" rx="4" fill="#ffffffee"/>
+<text x="700" y="574" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#b3314f" text-anchor="middle"><tspan x="700" dy="0">«Menú principal»</tspan></text>
+<rect x="375" y="660" width="400" height="84" rx="12" fill="#fff" stroke="#6a4fb3" stroke-width="2" opacity="1"/>
+<text x="575" y="694" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#1f2933" text-anchor="middle"><tspan x="575" dy="0">CONTINUE? → GAME OVER (Acto 1)</tspan></text>
+<text x="575" y="722" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="575" dy="0">sin vidas ni continuación → onGameOver</tspan></text>
+<path d="M575 390 L575 660" fill="none" stroke="#6a4fb3" stroke-width="2.2" marker-end="url(#a)"/>
+<rect x="590" y="514.7" width="73.52" height="23.5" rx="4" fill="#ffffffee"/>
+<text x="590" y="530" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#6a4fb3" text-anchor="start"><tspan x="590" dy="0">vidas = 0</tspan></text>
+<path d="M375 702 L115 702 L115 390" fill="none" stroke="#6a4fb3" stroke-width="2.2" marker-end="url(#a)"/>
+<rect x="141.4" y="678.7" width="117.2" height="23.5" rx="4" fill="#ffffffee"/>
+<text x="200" y="694" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#6a4fb3" text-anchor="middle"><tspan x="200" dy="0">regresa al Menú</tspan></text>
+<rect x="1065" y="800" width="645" height="130" rx="8" fill="#fff" stroke="#c5ccd3" stroke-width="1.5" stroke-dasharray="6 5" opacity="1"/>
+<text x="1085" y="832" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#1f2933" text-anchor="start"><tspan x="1085" dy="0">Pausa (Esc) dentro de los actos</tspan></text>
+<text x="1085" y="860" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#5b6770" text-anchor="start"><tspan x="1085" dy="0">Continuar regresa a la escena; «Menú principal» llama a</tspan><tspan x="1085" dy="19.5">switchScene('menu'). En el Acto 1 solo se pausa durante el</tspan><tspan x="1085" dy="19.5">modo play; en el Acto 3 no se pausa tras ser derrotado.</tspan></text></svg>

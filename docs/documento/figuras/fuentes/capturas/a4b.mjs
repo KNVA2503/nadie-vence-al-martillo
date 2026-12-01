@@ -1,0 +1,16 @@
+import { open, shot } from './lib.mjs';
+const { browser, page } = await open();
+const W = ms => page.waitForTimeout(ms);
+const ev = (f, a) => page.evaluate(f, a);
+await ev(() => window.__game.enterScene('act3'));
+await ev(() => { const s = window.__game.scene; s.startFight(); s.boss.group.scale.setScalar(1); s.boss.position.y = 0; s.boss.brain.setState('idle'); s.boss.position.x=0; s.boss.position.z=-3; s.lights.level=1.6; });
+await ev(() => { const s = window.__game.scene; const p=s.player; p.body.position.x = -5; p.body.position.z = 4.5;
+  s.followCam.yaw = Math.atan2(-5 - 3, 4.5 - (-5)); });
+await W(2500);
+await ev(() => { window.__game.scene.paused = true; });
+await W(500);
+await shot(page, 'cap_ao_on.png');
+await ev(() => { window.__game.scene.threeScene.userData.look.ao = false; });
+await W(500);
+await shot(page, 'cap_ao_off.png');
+await browser.close();

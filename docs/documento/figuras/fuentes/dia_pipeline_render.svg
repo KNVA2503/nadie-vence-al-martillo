@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1180" viewBox="0 0 1800 1180"><rect width="100%" height="100%" fill="#ffffff"/><defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#4a5560"/></marker>
+<marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#b3314f"/></marker>
+<marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#8a949c"/></marker>
+<marker id="o" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M1 1 L11 6 L1 11" fill="none" stroke="#4a5560" stroke-width="1.6"/></marker>
+</defs><text x="900" y="46" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#1f2933" text-anchor="middle"><tspan x="900" dy="0">Pipeline de render: pases del Renderer y cadena retro del Acto 1</tspan></text>
+<text x="900" y="78" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="900" dy="0">Orden real de los pases en src/render/Renderer.js (EffectComposer) y src/render/RetroPipeline.js</tspan></text>
+<rect x="30" y="110" width="1740" height="520" rx="16" fill="#fafbfc" stroke="#c5ccd3" stroke-width="1.5" opacity="1"/>
+<text x="54" y="142" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#1f2933" text-anchor="start"><tspan x="54" dy="0">A. Renderer.render(scene, camera): se repite cada cuadro con cualquier escena</tspan></text>
+<rect x="70" y="190" width="300" height="130" rx="12" fill="#e4eefb" stroke="#2d5fa8" stroke-width="2.2" opacity="1"/>
+<text x="220" y="234.73999999999998" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#1f2933" text-anchor="middle"><tspan x="220" dy="0">1. RenderPass</tspan></text>
+<text x="220" y="260.64" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="220" dy="0">Escena 3D → objetivo HalfFloat</tspan></text>
+<text x="220" y="278.84" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="220" dy="0">con textura de profundidad</tspan></text>
+<text x="220" y="297.03999999999996" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="220" dy="0">toon + contornos + sombras PCF</tspan></text>
+<rect x="432" y="190" width="300" height="130" rx="12" fill="#eee8fb" stroke="#6a4fb3" stroke-width="2.2" opacity="1"/>
+<text x="582" y="234.1" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#1f2933" text-anchor="middle"><tspan x="582" dy="0">2. AmbientOcclusionPass</tspan></text>
+<text x="582" y="259.3" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="582" dy="0">AO propio a media resolución</tspan></text>
+<text x="582" y="277.5" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="582" dy="0">solo calidad alta, cámara en</tspan></text>
+<text x="582" y="295.7" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="582" dy="0">perspectiva y look.ao = true</tspan></text>
+<rect x="794" y="190" width="300" height="130" rx="12" fill="#fff3d6" stroke="#b9770e" stroke-width="2.2" opacity="1"/>
+<text x="944" y="234.73999999999998" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#1f2933" text-anchor="middle"><tspan x="944" dy="0">3. UnrealBloomPass</tspan></text>
+<text x="944" y="260.64" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="944" dy="0">intensidad 0.5, radio 0.45,</tspan></text>
+<text x="944" y="278.84" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="944" dy="0">umbral 0.95</tspan></text>
+<text x="944" y="297.03999999999996" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="944" dy="0">(0.15 en el Acto 1)</tspan></text>
+<rect x="1156" y="190" width="300" height="130" rx="12" fill="#fde6ea" stroke="#b3314f" stroke-width="2.2" opacity="1"/>
+<text x="1306" y="234.73999999999998" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#1f2933" text-anchor="middle"><tspan x="1306" dy="0">4. Pases propios</tspan></text>
+<text x="1306" y="260.64" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="1306" dy="0">Acto 1: CRTPass + GlitchPass</tspan></text>
+<text x="1306" y="278.84" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="1306" dy="0">Acto 2: BlackWhitePass + GlitchPass</tspan></text>
+<text x="1306" y="297.03999999999996" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="1306" dy="0">Acto 3: GlitchPass</tspan></text>
+<text x="1306" y="342" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13.5" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="1306" dy="0">se insertan justo antes del OutputPass (espacio lineal HDR)</tspan></text>
+<path d="M370 255 L432 255" fill="none" stroke="#4a5560" stroke-width="2.2" marker-end="url(#a)"/>
+<path d="M732 255 L794 255" fill="none" stroke="#4a5560" stroke-width="2.2" marker-end="url(#a)"/>
+<path d="M1094 255 L1156 255" fill="none" stroke="#4a5560" stroke-width="2.2" marker-end="url(#a)"/>
+<text x="70" y="176" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#5b6770" text-anchor="start"><tspan x="70" dy="0">Escena activa (threeScene) + su cámara</tspan></text>
+<rect x="70" y="400" width="300" height="130" rx="12" fill="#e0f4f1" stroke="#1f8a7d" stroke-width="2.2" opacity="1"/>
+<text x="220" y="444.74" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#1f2933" text-anchor="middle"><tspan x="220" dy="0">5. OutputPass</tspan></text>
+<text x="220" y="470.64" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="220" dy="0">mapeo de tonos ACES Filmic</tspan></text>
+<text x="220" y="488.84" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="220" dy="0">(sin curva en el Acto 1)</tspan></text>
+<text x="220" y="507.04" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="220" dy="0">y conversión a sRGB</tspan></text>
+<rect x="432" y="400" width="300" height="130" rx="12" fill="#e6f5e1" stroke="#3f8a2e" stroke-width="2.2" opacity="1"/>
+<text x="582" y="444.74" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#1f2933" text-anchor="middle"><tspan x="582" dy="0">6. GradePass</tspan></text>
+<text x="582" y="470.64" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="582" dy="0">etalonaje lift / gamma / gain,</tspan></text>
+<text x="582" y="488.84" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="582" dy="0">saturación y viñeta según</tspan></text>
+<text x="582" y="507.04" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="582" dy="0">scene.userData.look.grade</tspan></text>
+<rect x="794" y="400" width="300" height="130" rx="12" fill="#e4eefb" stroke="#2d5fa8" stroke-width="2.2" opacity="1"/>
+<text x="944" y="444.74" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#1f2933" text-anchor="middle"><tspan x="944" dy="0">7. FXAA</tspan></text>
+<text x="944" y="470.64" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="944" dy="0">antialiasing de pantalla</tspan></text>
+<text x="944" y="488.84" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="944" dy="0">solo con cámara en perspectiva</tspan></text>
+<text x="944" y="507.04" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="944" dy="0">(apagado en vistas ortográficas)</tspan></text>
+<rect x="1156" y="400" width="300" height="130" rx="12" fill="#eef0f2" stroke="#5b6770" stroke-width="2.2" opacity="1"/>
+<text x="1306" y="453.84000000000003" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#1f2933" text-anchor="middle"><tspan x="1306" dy="0">Canvas WebGL</tspan></text>
+<text x="1306" y="479.74" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="1306" dy="0">imagen final en pantalla</tspan></text>
+<text x="1306" y="497.94" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="1306" dy="0">pixelRatio 1.5 (alta) o 1 (baja)</tspan></text>
+<path d="M370 465 L432 465" fill="none" stroke="#4a5560" stroke-width="2.2" marker-end="url(#a)"/>
+<path d="M732 465 L794 465" fill="none" stroke="#4a5560" stroke-width="2.2" marker-end="url(#a)"/>
+<path d="M1094 465 L1156 465" fill="none" stroke="#4a5560" stroke-width="2.2" marker-end="url(#a)"/>
+<text x="1476" y="420" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="20" font-weight="400" fill="#1f2933" text-anchor="start"><tspan x="1476" dy="0"></tspan></text>
+<rect x="1508" y="404" width="250" height="122" rx="12" fill="#fff3d6" stroke="#b9770e" stroke-width="2.2" stroke-dasharray="7 5" opacity="1"/>
+<text x="1633" y="444.74" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#1f2933" text-anchor="middle"><tspan x="1633" dy="0">renderOverlay</tspan></text>
+<text x="1633" y="470.64" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="1633" dy="0">Minimapa (Acto 2):</tspan></text>
+<text x="1633" y="488.84" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="1633" dy="0">cámara cenital + scissor</tspan></text>
+<text x="1633" y="507.04" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="1633" dy="0">sobre la imagen final</tspan></text>
+<path d="M1456 495 L1508 495" fill="none" stroke="#4a5560" stroke-width="2.2" stroke-dasharray="6 4" marker-end="url(#a)"/>
+<path d="M1306 350 L1306 368" fill="none" stroke="#4a5560" stroke-width="2.2"/>
+<path d="M1306 368 L220 368 L220 400" fill="none" stroke="#4a5560" stroke-width="2.2" marker-end="url(#a)"/>
+<text x="900" y="392" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="900" dy="0">los pases habilitados se encadenan; los apagados se omiten (enabled = false)</tspan></text>
+<text x="54" y="596" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#5b6770" text-anchor="start"><tspan x="54" dy="0">Calidad alta: AO + sombras completas + pixelRatio ≤ 1.5. Calidad baja (F9, ?quality=low): sin AO, sombras a la mitad por lado y pixelRatio 1.</tspan></text>
+<rect x="30" y="660" width="1740" height="500" rx="16" fill="#faf8ff" stroke="#c9bfe8" stroke-width="1.5" opacity="1"/>
+<text x="54" y="692" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#1f2933" text-anchor="start"><tspan x="54" dy="0">B. RetroPipeline (Acto 1): el arcade se dibuja a 320 × 180 antes de entrar al pipeline general</tspan></text>
+<rect x="60" y="730" width="270" height="110" rx="12" fill="#eee8fb" stroke="#6a4fb3" stroke-width="2.2" opacity="1"/>
+<text x="195" y="773.8399999999999" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#1f2933" text-anchor="middle"><tspan x="195" dy="0">Escena del arcade</tspan></text>
+<text x="195" y="799.74" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="195" dy="0">cámara ortográfica a 30°</tspan></text>
+<text x="195" y="817.9399999999999" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="195" dy="0">+ escena del HUD (píxeles)</tspan></text>
+<rect x="400" y="730" width="280" height="110" rx="12" fill="#e4eefb" stroke="#2d5fa8" stroke-width="2.2" opacity="1"/>
+<text x="540" y="773.8399999999999" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#1f2933" text-anchor="middle"><tspan x="540" dy="0">sceneTarget</tspan></text>
+<text x="540" y="799.74" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="540" dy="0">320 × 180, HalfFloat,</tspan></text>
+<text x="540" y="817.9399999999999" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="540" dy="0">NearestFilter, con profundidad</tspan></text>
+<rect x="750" y="730" width="290" height="110" rx="12" fill="#fde6ea" stroke="#b3314f" stroke-width="2.2" opacity="1"/>
+<text x="895" y="764.74" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#1f2933" text-anchor="middle"><tspan x="895" dy="0">PaletteDitherPass</tspan></text>
+<text x="895" y="790.6400000000001" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="895" dy="0">25 colores tipo NES,</tspan></text>
+<text x="895" y="808.84" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="895" dy="0">dithering Bayer 4×4</tspan></text>
+<text x="895" y="827.0400000000001" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="895" dy="0">(DITHER_SPREAD = 0.14)</tspan></text>
+<rect x="1110" y="730" width="280" height="110" rx="12" fill="#e4eefb" stroke="#2d5fa8" stroke-width="2.2" opacity="1"/>
+<text x="1250" y="773.8399999999999" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#1f2933" text-anchor="middle"><tspan x="1250" dy="0">paletteTarget</tspan></text>
+<text x="1250" y="799.74" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="1250" dy="0">320 × 180 cuantizado</tspan></text>
+<text x="1250" y="817.9399999999999" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="1250" dy="0">= «texture» del arcade</tspan></text>
+<path d="M330 785 L400 785" fill="none" stroke="#4a5560" stroke-width="2.2" marker-end="url(#a)"/>
+<path d="M680 785 L750 785" fill="none" stroke="#4a5560" stroke-width="2.2" marker-end="url(#a)"/>
+<path d="M1040 785 L1110 785" fill="none" stroke="#4a5560" stroke-width="2.2" marker-end="url(#a)"/>
+<text x="1425" y="766" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#1f2933" text-anchor="start"><tspan x="1425" dy="0">La misma textura sirve a dos vistas:</tspan></text>
+<path d="M1250 840 L1250 900 L420 900" fill="none" stroke="#4a5560" stroke-width="2.2" marker-end="url(#a)"/>
+<path d="M1250 900 L1250 1020 L1100 1020" fill="none" stroke="#4a5560" stroke-width="2.2" marker-end="url(#a)"/>
+<rect x="60" y="880" width="360" height="130" rx="12" fill="#eef0f2" stroke="#5b6770" stroke-width="2.2" opacity="1"/>
+<text x="240" y="907.525" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#1f2933" text-anchor="middle"><tspan x="240" dy="0">Vista «room» (sala)</tspan></text>
+<text x="240" y="932.0749999999999" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13.5" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="240" dy="0">la textura es el material de la pantalla</tspan></text>
+<text x="240" y="949.625" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13.5" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="240" dy="0">de la tele; cámara en perspectiva →</tspan></text>
+<text x="240" y="967.175" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13.5" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="240" dy="0">pipeline A (con AO, FXAA, etalonaje)</tspan></text>
+<text x="240" y="984.725" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13.5" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="240" dy="0">senseScreen: average.frag promedia</tspan></text>
+<text x="240" y="1002.275" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13.5" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="240" dy="0">la pantalla y da luz a la sala</tspan></text>
+<rect x="560" y="950" width="540" height="140" rx="12" fill="#fde6ea" stroke="#b3314f" stroke-width="2.2" opacity="1"/>
+<text x="830" y="982.525" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#1f2933" text-anchor="middle"><tspan x="830" dy="0">Vista «screen» (pantalla completa)</tspan></text>
+<text x="830" y="1007.0749999999999" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13.5" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="830" dy="0">ScreenView: quad ortográfico 16:9 con la textura (sin filtrar)</tspan></text>
+<text x="830" y="1024.625" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13.5" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="830" dy="0">pipeline A con tone mapping apagado: RenderPass → Bloom 0.15</tspan></text>
+<text x="830" y="1042.175" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13.5" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="830" dy="0">→ CRTPass (curvatura, barrido de 180 líneas,</tspan></text>
+<text x="830" y="1059.725" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13.5" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="830" dy="0">aberración cromática, viñeta) → GlitchPass → OutputPass</tspan></text>
+<text x="830" y="1077.275" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13.5" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="830" dy="0">FXAA apagado para conservar los píxeles</tspan></text>
+<path d="M420 945 L420 945" fill="none" stroke="#4a5560" stroke-width="2.2"/>
+<text x="1130" y="1070" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14.5" font-weight="400" fill="#5b6770" text-anchor="start"><tspan x="1130" dy="0">Giro del Acto 1: GlitchPass sube de 0.3 a 1.0 sobre la imagen congelada</tspan></text></svg>

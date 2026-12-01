@@ -1,0 +1,14 @@
+import { open, shot } from './lib.mjs';
+const { browser, page } = await open();
+const W = ms => page.waitForTimeout(ms);
+const ev = (f, a) => page.evaluate(f, a);
+await ev(() => window.__game.enterScene('act3'));
+await ev(() => { const s = window.__game.scene; s.startFight(); s.boss.group.scale.setScalar(1); s.boss.position.y = 0; s.boss.brain.setState('idle'); s.player.health.invulnerableTimer = 99; });
+await ev(() => { const s = window.__game.scene; const p=s.player; p.body.position.x = 2; p.body.position.z = 7.5;
+  const b = s.boss.position; b.x = 0; b.z = -3; s.boss.facing = 0; 
+  s.followCam.yaw = Math.atan2(2 - b.x, 7.5 - b.z); });
+await W(1500);
+await ev(() => { window.__game.scene.boss.brain.setState('slam'); });
+await W(1100+300);
+await shot(page, 'cap_martillazo.png');
+await browser.close();

@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1000" viewBox="0 0 1800 1000"><rect width="100%" height="100%" fill="#ffffff"/><defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#4a5560"/></marker>
+<marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#b3314f"/></marker>
+<marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#8a949c"/></marker>
+<marker id="o" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M1 1 L11 6 L1 11" fill="none" stroke="#4a5560" stroke-width="1.6"/></marker>
+</defs><text x="900" y="46" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#1f2933" text-anchor="middle"><tspan x="900" dy="0">Máquina de estados de los enemigos del arcade (src/scenes/act1/enemyFsm.js)</tspan></text>
+<text x="900" y="78" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="900" dy="0">Misma FSM para los Triple Maliantes, el Monstruo Rosa y El Martillo; solo cambian los parámetros de ENEMIES</tspan></text>
+<rect x="40" y="120" width="1720" height="330" rx="18" fill="#fafbfc" stroke="#9aa5ae" stroke-width="2" stroke-dasharray="9 6" opacity="1"/>
+<text x="60" y="152" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#5b6770" text-anchor="start"><tspan x="60" dy="0">Estados vulnerables (reciben golpes): approach, windup, attack, recover y hitstun</tspan></text>
+<rect x="90" y="215" width="250" height="100" rx="12" fill="#e4eefb" stroke="#2d5fa8" stroke-width="2.2" opacity="1"/>
+<text x="215" y="261.64" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#1f2933" text-anchor="middle"><tspan x="215" dy="0">approach</tspan></text>
+<text x="215" y="290.14" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="215" dy="0">camina hacia el héroe</tspan></text>
+<rect x="500" y="215" width="250" height="100" rx="12" fill="#fff3d6" stroke="#b9770e" stroke-width="2.2" opacity="1"/>
+<text x="625" y="261.64" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#1f2933" text-anchor="middle"><tspan x="625" dy="0">windup</tspan></text>
+<text x="625" y="290.14" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="625" dy="0">telegrafía el golpe</tspan></text>
+<rect x="910" y="215" width="250" height="100" rx="12" fill="#fde6ea" stroke="#b3314f" stroke-width="2.2" opacity="1"/>
+<text x="1035" y="262.94" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#1f2933" text-anchor="middle"><tspan x="1035" dy="0">attack</tspan></text>
+<text x="1035" y="288.84" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="1035" dy="0">lastima en [hitStart, hitEnd]</tspan></text>
+<rect x="1320" y="215" width="250" height="100" rx="12" fill="#e0f4f1" stroke="#1f8a7d" stroke-width="2.2" opacity="1"/>
+<text x="1445" y="261.64" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#1f2933" text-anchor="middle"><tspan x="1445" dy="0">recover</tspan></text>
+<text x="1445" y="290.14" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="1445" dy="0">queda expuesto</tspan></text>
+<path d="M340 265 L500 265" fill="none" stroke="#4a5560" stroke-width="2.2" marker-end="url(#a)"/>
+<rect x="357.76" y="229.7" width="124.48" height="41" rx="4" fill="#ffffffee"/>
+<text x="420" y="245" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#1f2933" text-anchor="middle"><tspan x="420" dy="0">en rango y</tspan><tspan x="420" dy="17.5">enfriamiento ≤ 0</tspan></text>
+<path d="M750 265 L910 265" fill="none" stroke="#4a5560" stroke-width="2.2" marker-end="url(#a)"/>
+<rect x="793.24" y="237.7" width="73.52" height="23.5" rx="4" fill="#ffffffee"/>
+<text x="830" y="253" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#1f2933" text-anchor="middle"><tspan x="830" dy="0">timer ≤ 0</tspan></text>
+<path d="M1160 265 L1320 265" fill="none" stroke="#4a5560" stroke-width="2.2" marker-end="url(#a)"/>
+<rect x="1203.24" y="237.7" width="73.52" height="23.5" rx="4" fill="#ffffffee"/>
+<text x="1240" y="253" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#1f2933" text-anchor="middle"><tspan x="1240" dy="0">timer ≤ 0</tspan></text>
+<path d="M1445 315 L1445 355 L215 355 L215 315" fill="none" stroke="#4a5560" stroke-width="2.2" marker-end="url(#a)"/>
+<rect x="552.8" y="332.75" width="694.4" height="24.75" rx="4" fill="#ffffffee"/>
+<text x="900" y="349" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#1f2933" text-anchor="middle"><tspan x="900" dy="0">resume(): timer ≤ 0 → vuelve a acercarse tras una pausa aleatoria (0.7 a 1.3 × cooldown)</tspan></text>
+<rect x="300" y="600" width="250" height="100" rx="12" fill="#eee8fb" stroke="#6a4fb3" stroke-width="2.2" opacity="1"/>
+<text x="425" y="646.64" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#1f2933" text-anchor="middle"><tspan x="425" dy="0">hitstun</tspan></text>
+<text x="425" y="675.14" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="425" dy="0">aturdido breve</tspan></text>
+<rect x="700" y="600" width="250" height="100" rx="12" fill="#fde6ea" stroke="#b3314f" stroke-width="2.2" opacity="1"/>
+<text x="825" y="646.64" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#1f2933" text-anchor="middle"><tspan x="825" dy="0">knockback</tspan></text>
+<text x="825" y="675.14" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="825" dy="0">sale volando</tspan></text>
+<rect x="1100" y="600" width="250" height="100" rx="12" fill="#fde6ea" stroke="#b3314f" stroke-width="2.2" opacity="1"/>
+<text x="1225" y="646.64" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#1f2933" text-anchor="middle"><tspan x="1225" dy="0">knockdown</tspan></text>
+<text x="1225" y="675.14" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="1225" dy="0">yace en el piso</tspan></text>
+<rect x="1500" y="600" width="220" height="100" rx="12" fill="#eef0f2" stroke="#5b6770" stroke-width="4" opacity="1"/>
+<text x="1610" y="647.9399999999999" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#1f2933" text-anchor="middle"><tspan x="1610" dy="0">dead</tspan></text>
+<text x="1610" y="673.84" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="1610" dy="0">parpadea y se quita</tspan></text>
+<path d="M425 450 L425 600" fill="none" stroke="#6a4fb3" stroke-width="2.2" marker-end="url(#a)"/>
+<rect x="436" y="474.7" width="124.48" height="41" rx="4" fill="#ffffffee"/>
+<text x="436" y="490" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#6a4fb3" text-anchor="start"><tspan x="436" dy="0">golpe no letal</tspan><tspan x="436" dy="17.5">(combo &lt; límite)</tspan></text>
+<path d="M825 450 L825 600" fill="none" stroke="#b3314f" stroke-width="2.2" marker-end="url(#r)"/>
+<rect x="836" y="474.7" width="335.6" height="41" rx="4" fill="#ffffffee"/>
+<text x="836" y="490" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#b3314f" text-anchor="start"><tspan x="836" dy="0">golpe con vida 0, patada o mueble (knockdown)</tspan><tspan x="836" dy="17.5">o combo ≥ comboLimit</tspan></text>
+<path d="M300 650 L130 650 L130 315" fill="none" stroke="#6a4fb3" stroke-width="2.2" marker-end="url(#a)"/>
+<rect x="140" y="674.7" width="153.6" height="23.5" rx="4" fill="#ffffffee"/>
+<text x="140" y="690" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#6a4fb3" text-anchor="start"><tspan x="140" dy="0">timer ≤ 0 → approach</tspan></text>
+<path d="M950 650 L1100 650" fill="none" stroke="#4a5560" stroke-width="2.2" marker-end="url(#a)"/>
+<rect x="988.24" y="620.7" width="73.52" height="23.5" rx="4" fill="#ffffffee"/>
+<text x="1025" y="636" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#1f2933" text-anchor="middle"><tspan x="1025" dy="0">timer ≤ 0</tspan></text>
+<path d="M1225 600 L1225 560 L310 560 L310 315" fill="none" stroke="#1f8a7d" stroke-width="2.2" marker-end="url(#a)"/>
+<rect x="875.1" y="537.75" width="249.8" height="24.75" rx="4" fill="#ffffffee"/>
+<text x="1000" y="554" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#1f8a7d" text-anchor="middle"><tspan x="1000" dy="0">timer ≤ 0 y vida &gt; 0 → resume()</tspan></text>
+<path d="M1350 650 L1500 650" fill="none" stroke="#b3314f" stroke-width="2.2" marker-end="url(#r)"/>
+<rect x="1384.6" y="616.7" width="80.8" height="41" rx="4" fill="#ffffffee"/>
+<text x="1425" y="632" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#b3314f" text-anchor="middle"><tspan x="1425" dy="0">timer ≤ 0</tspan><tspan x="1425" dy="17.5">y vida = 0</tspan></text>
+<path d="M1610 700 L1610 790" fill="none" stroke="#8a949c" stroke-width="2.2" marker-end="url(#g)"/>
+<rect x="1500" y="790" width="220" height="60" rx="12" fill="#eef0f2" stroke="#5b6770" stroke-width="2.2" opacity="1"/>
+<text x="1610" y="825.44" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#1f2933" text-anchor="middle"><tspan x="1610" dy="0">removed = true</tspan></text>
+<rect x="1626" y="736.7" width="73.52" height="23.5" rx="4" fill="#ffffffee"/>
+<text x="1626" y="752" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#1f2933" text-anchor="start"><tspan x="1626" dy="0">timer ≤ 0</tspan></text>
+<rect x="60" y="790" width="1330" height="170" rx="8" fill="#fff" stroke="#c5ccd3" stroke-width="1.5" opacity="1"/>
+<text x="80" y="820" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#1f2933" text-anchor="start"><tspan x="80" dy="0">Parámetros por enemigo (params.js, en segundos)</tspan></text>
+<text x="80" y="850" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#5b6770" text-anchor="start"><tspan x="80" dy="0">Enemigo</tspan></text>
+<text x="360" y="850" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#5b6770" text-anchor="start"><tspan x="360" dy="0">Vida</tspan></text>
+<text x="460" y="850" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#5b6770" text-anchor="start"><tspan x="460" dy="0">windup</tspan></text>
+<text x="580" y="850" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#5b6770" text-anchor="start"><tspan x="580" dy="0">attack</tspan></text>
+<text x="700" y="850" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#5b6770" text-anchor="start"><tspan x="700" dy="0">recover</tspan></text>
+<text x="830" y="850" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#5b6770" text-anchor="start"><tspan x="830" dy="0">knockdown</tspan></text>
+<text x="990" y="850" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#5b6770" text-anchor="start"><tspan x="990" dy="0">límite de combo</tspan></text>
+<text x="80" y="880" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#1f2933" text-anchor="start"><tspan x="80" dy="0">Triple Maliante (thug)</tspan></text>
+<text x="360" y="880" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#1f2933" text-anchor="start"><tspan x="360" dy="0">3</tspan></text>
+<text x="460" y="880" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#1f2933" text-anchor="start"><tspan x="460" dy="0">0.5</tspan></text>
+<text x="580" y="880" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#1f2933" text-anchor="start"><tspan x="580" dy="0">0.3</tspan></text>
+<text x="700" y="880" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#1f2933" text-anchor="start"><tspan x="700" dy="0">0.6</tspan></text>
+<text x="830" y="880" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#1f2933" text-anchor="start"><tspan x="830" dy="0">0.8</tspan></text>
+<text x="990" y="880" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#1f2933" text-anchor="start"><tspan x="990" dy="0">3</tspan></text>
+<text x="80" y="904" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#1f2933" text-anchor="start"><tspan x="80" dy="0">Monstruo Rosa (miniBoss)</tspan></text>
+<text x="360" y="904" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#1f2933" text-anchor="start"><tspan x="360" dy="0">3</tspan></text>
+<text x="460" y="904" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#1f2933" text-anchor="start"><tspan x="460" dy="0">1.4</tspan></text>
+<text x="580" y="904" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#1f2933" text-anchor="start"><tspan x="580" dy="0">0.45</tspan></text>
+<text x="700" y="904" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#1f2933" text-anchor="start"><tspan x="700" dy="0">0.9</tspan></text>
+<text x="830" y="904" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#1f2933" text-anchor="start"><tspan x="830" dy="0">1.4</tspan></text>
+<text x="990" y="904" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#1f2933" text-anchor="start"><tspan x="990" dy="0">99</tspan></text>
+<text x="80" y="928" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#1f2933" text-anchor="start"><tspan x="80" dy="0">El Martillo (martillo)</tspan></text>
+<text x="360" y="928" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#1f2933" text-anchor="start"><tspan x="360" dy="0">999*</tspan></text>
+<text x="460" y="928" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#1f2933" text-anchor="start"><tspan x="460" dy="0">1.0</tspan></text>
+<text x="580" y="928" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#1f2933" text-anchor="start"><tspan x="580" dy="0">0.4</tspan></text>
+<text x="700" y="928" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#1f2933" text-anchor="start"><tspan x="700" dy="0">1.1</tspan></text>
+<text x="830" y="928" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#1f2933" text-anchor="start"><tspan x="830" dy="0">2.2</tspan></text>
+<text x="990" y="928" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#1f2933" text-anchor="start"><tspan x="990" dy="0">999</tspan></text>
+<text x="80" y="950" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13.5" font-weight="400" fill="#5b6770" text-anchor="start"><tspan x="80" dy="0">* La salud real de El Martillo vive en MartilloHealth (4 golpes de mueble); la FSM nunca lo mata.</tspan></text></svg>

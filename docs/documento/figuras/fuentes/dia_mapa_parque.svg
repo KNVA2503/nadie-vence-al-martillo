@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1290" viewBox="0 0 1800 1290"><rect width="100%" height="100%" fill="#ffffff"/><defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#4a5560"/></marker>
+<marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#b3314f"/></marker>
+<marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#8a949c"/></marker>
+<marker id="o" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M1 1 L11 6 L1 11" fill="none" stroke="#4a5560" stroke-width="1.6"/></marker>
+</defs><text x="900" y="46" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#1f2933" text-anchor="middle"><tspan x="900" dy="0">Mapa del parque del Acto 2 (vista cenital, 120 × 120 m)</tspan></text>
+<text x="900" y="78" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#5b6770" text-anchor="middle"><tspan x="900" dy="0">Coordenadas de src/scenes/act2/layout.js: x crece al este, z al sur (hacia la calle); la casa está en el origen</tspan></text>
+<rect x="60" y="140" width="1080" height="1080" rx="4" fill="#e8f3df" stroke="#8a6a3b" stroke-width="5" opacity="1"/>
+<text x="68" y="132" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#5b6770" text-anchor="start"><tspan x="68" dy="0">Límite del parque (cerca): x, z ∈ [−60, 60]</tspan></text>
+<rect x="60" y="1049" width="1080" height="54" rx="0" fill="#d4d8dc" stroke="#9aa1a8" stroke-width="1.5" opacity="1"/>
+<line x1="60" y1="1076" x2="1140" y2="1076" stroke="#f2c230" stroke-width="3" stroke-dasharray="26 18"/>
+<text x="78" y="1081" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#5b6770" text-anchor="start"><tspan x="78" dy="0">Calle (z 41 a 47)</tspan></text>
+<ellipse cx="528" cy="302" rx="126" ry="81" fill="#bfe0f5" stroke="#3b88c3" stroke-width="3"/>
+<text x="528" y="266" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#2a6aa0" text-anchor="middle"><tspan x="528" dy="0">Lago</tspan></text>
+<text x="528" y="293" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#2a6aa0" text-anchor="middle"><tspan x="528" dy="0">a = 14 m, b = 9 m</tspan></text>
+<rect x="517.2" y="312.8" width="21.599999999999998" height="75.60000000000001" rx="2" fill="#b98b52" stroke="#6e4d22" stroke-width="1.5" opacity="1"/>
+<text x="550" y="414.5" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#6e4d22" text-anchor="start"><tspan x="550" dy="0">Muelle</tspan></text>
+<rect x="501" y="608" width="198" height="144" rx="3" fill="#f3dfb6" stroke="#8a6a3b" stroke-width="3" opacity="1"/>
+<text x="600" y="739.4" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#1f2933" text-anchor="middle"><tspan x="600" dy="0">Casa (sala, 22 × 16 m)</tspan></text>
+<rect x="771" y="666.5" width="18" height="27" rx="1" fill="#d9a864" stroke="#8a5a1e" stroke-width="1.4" opacity="1"/>
+<rect x="753" y="666.5" width="18" height="27" rx="1" fill="#d9a864" stroke="#8a5a1e" stroke-width="1.4" opacity="1"/>
+<rect x="735" y="666.5" width="18" height="27" rx="1" fill="#d9a864" stroke="#8a5a1e" stroke-width="1.4" opacity="1"/>
+<rect x="717" y="666.5" width="18" height="27" rx="1" fill="#d9a864" stroke="#8a5a1e" stroke-width="1.4" opacity="1"/>
+<rect x="699" y="666.5" width="18" height="27" rx="1" fill="#d9a864" stroke="#8a5a1e" stroke-width="1.4" opacity="1"/>
+<text x="796.1999999999999" y="676" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13.5" font-weight="400" fill="#8a5a1e" text-anchor="start"><tspan x="796.1999999999999" dy="0">Escalera de cajas al techo</tspan><tspan x="796.1999999999999" dy="16.875">(5 peldaños de 1.4 m)</tspan></text>
+<circle cx="384" cy="860" r="29.7" fill="#cfe6f7" stroke="#6a8aa5" stroke-width="3"/>
+<circle cx="384" cy="860" r="9" fill="#9cc2dc"/>
+<text x="384" y="822.3" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#1f2933" text-anchor="middle"><tspan x="384" dy="0">Fuente</tspan></text>
+<rect x="186" y="486.5" width="72" height="63" rx="2" fill="#c9a273" stroke="#6e4d22" stroke-width="2.5" opacity="1"/>
+<text x="222" y="478.5" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#1f2933" text-anchor="middle"><tspan x="222" dy="0">Cobertizo de Skips</tspan></text>
+<rect x="897" y="466.7" width="90" height="30.599999999999998" rx="2" fill="#cfd8de" stroke="#5b6770" stroke-width="2.5" opacity="1"/>
+<text x="942" y="458.7" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#1f2933" text-anchor="middle"><tspan x="942" dy="0">Remolque de Musculoso y Fantasmín</tspan></text>
+<rect x="307.5" y="356" width="45" height="36" rx="8" fill="#b7b7b0" stroke="#6b6b64" stroke-width="2.2" opacity="1"/>
+<text x="299.5" y="379" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#4a4a44" text-anchor="end"><tspan x="299.5" dy="0">Roca</tspan></text>
+<rect x="323.7" y="457.7" width="12.6" height="12.6" rx="1" fill="#d9a864" stroke="#8a5a1e" stroke-width="2" opacity="1"/>
+<text x="348" y="468" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13.5" font-weight="400" fill="#8a5a1e" text-anchor="start"><tspan x="348" dy="0">Caja empujable</tspan></text>
+<path d="M330 455 L330 404.5" fill="none" stroke="#8a5a1e" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#a)"/>
+<rect x="537" y="1130" width="126" height="72" rx="3" fill="#f0e3c4" stroke="#1f3f78" stroke-width="3" opacity="1"/>
+<text x="677" y="1171" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#1f2933" text-anchor="start"><tspan x="677" dy="0">Tienda de electrónica (Jimmy)</tspan></text>
+<circle cx="285" cy="518" r="7" fill="#fff" stroke="#b3314f" stroke-width="3"/>
+<text x="297" y="523" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#b3314f" text-anchor="start"><tspan x="297" dy="0">Skips</tspan></text>
+<circle cx="384" cy="918.5" r="7" fill="#fff" stroke="#b3314f" stroke-width="3"/>
+<text x="384" y="942.5" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#b3314f" text-anchor="middle"><tspan x="384" dy="0">Papaleta</tspan></text>
+<circle cx="915" cy="527" r="7" fill="#fff" stroke="#b3314f" stroke-width="3"/>
+<text x="903" y="532" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#b3314f" text-anchor="end"><tspan x="903" dy="0">Musculoso</tspan></text>
+<circle cx="964.5" cy="531.5" r="7" fill="#fff" stroke="#b3314f" stroke-width="3"/>
+<text x="976.5" y="536.5" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#b3314f" text-anchor="start"><tspan x="976.5" dy="0">Fantasmín</tspan></text>
+<circle cx="654" cy="806" r="7" fill="#fff" stroke="#b3314f" stroke-width="3"/>
+<text x="666" y="811" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#b3314f" text-anchor="start"><tspan x="666" dy="0">Benson</tspan></text>
+<circle cx="600" cy="1184" r="7" fill="#fff" stroke="#b3314f" stroke-width="3"/>
+<polygon points="600,687 591,706 609,706" fill="#2d5fa8" stroke="#1d3f70" stroke-width="2"/>
+<text x="613" y="703" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#2d5fa8" text-anchor="start"><tspan x="613" dy="0">Inicio (0, 2)</tspan></text>
+<rect x="594" y="621" width="12" height="10" fill="#444" stroke="#111" stroke-width="1.5"/>
+<text x="612" y="631" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#222" text-anchor="start"><tspan x="612" dy="0">Tele (0, −6)</tspan></text>
+<polygon points="627,647 641,662 627,677 613,662" fill="#ffd45c" stroke="#a37400" stroke-width="2.5"/>
+<text x="627" y="668" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="16" font-weight="800" fill="#1f2933" text-anchor="middle"><tspan x="627" dy="0">1</tspan></text>
+<polygon points="202.2,494 216.2,509 202.2,524 188.2,509" fill="#ffd45c" stroke="#a37400" stroke-width="2.5"/>
+<text x="202.2" y="515" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="16" font-weight="800" fill="#1f2933" text-anchor="middle"><tspan x="202.2" dy="0">2</tspan></text>
+<polygon points="946.5,531.8 960.5,546.8 946.5,561.8 932.5,546.8" fill="#ffd45c" stroke="#a37400" stroke-width="2.5"/>
+<text x="946.5" y="552.8" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="16" font-weight="800" fill="#1f2933" text-anchor="middle"><tspan x="946.5" dy="0">3</tspan></text>
+<polygon points="328.2,369.8 342.2,384.8 328.2,399.8 314.2,384.8" fill="#ffd45c" stroke="#a37400" stroke-width="2.5"/>
+<text x="328.2" y="390.8" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="16" font-weight="800" fill="#1f2933" text-anchor="middle"><tspan x="328.2" dy="0">4</tspan></text>
+<line x1="96" y1="1184" x2="276" y2="1184" stroke="#1f2933" stroke-width="4"/><line x1="96" y1="1178" x2="96" y2="1190" stroke="#1f2933" stroke-width="3"/><line x1="276" y1="1178" x2="276" y2="1190" stroke="#1f2933" stroke-width="3"/>
+<text x="186" y="1174" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#1f2933" text-anchor="middle"><tspan x="186" dy="0">20 m</tspan></text>
+<path d="M1068 256 L1068 212" fill="none" stroke="#4a5560" stroke-width="3" marker-end="url(#a)"/>
+<text x="1068" y="204" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#1f2933" text-anchor="middle"><tspan x="1068" dy="0">N (−z)</tspan></text>
+<rect x="1160" y="130" width="610" height="1100" rx="12" fill="#fff" stroke="#c5ccd3" stroke-width="1.5" opacity="1"/>
+<text x="1184" y="168" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#1f2933" text-anchor="start"><tspan x="1184" dy="0">Referencias</tspan></text>
+<circle cx="1200" cy="205" r="7" fill="#fff" stroke="#b3314f" stroke-width="3"/>
+<text x="1220" y="211" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#1f2933" text-anchor="start"><tspan x="1220" dy="0">Personaje no jugable (NPC con diálogo)</tspan></text>
+<polygon points="1200,189 1214,204 1200,219 1186,204" transform="translate(0,48)" fill="#ffd45c" stroke="#a37400" stroke-width="2.5"/>
+<text x="1228" y="259" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#1f2933" text-anchor="start"><tspan x="1228" dy="0">Parte de la tele (número de recolección)</tspan></text>
+<polygon points="1200,282 1191,301 1209,301" fill="#2d5fa8" stroke="#1d3f70" stroke-width="2"/>
+<text x="1228" y="298" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#1f2933" text-anchor="start"><tspan x="1228" dy="0">Posición inicial del jugador (Rigby aparece en (−2.5, 3.5))</tspan></text>
+<rect x="1188" y="322" width="24" height="16" fill="#d9a864" stroke="#8a5a1e" stroke-width="2"/>
+<text x="1228" y="336" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#1f2933" text-anchor="start"><tspan x="1228" dy="0">Caja empujable y escalera de cajas</tspan></text>
+<text x="1184" y="392" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#1f2933" text-anchor="start"><tspan x="1184" dy="0">Partes de la tele y dónde están</tspan></text>
+<polygon points="1200,426 1214,441 1200,456 1186,441" fill="#ffd45c" stroke="#a37400" stroke-width="2.5"/>
+<text x="1200" y="447" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="800" fill="#1f2933" text-anchor="middle"><tspan x="1200" dy="0">1</tspan></text>
+<text x="1228" y="442" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#1f2933" text-anchor="start"><tspan x="1228" dy="0">Antena de conejo  (3, −2), techo</tspan></text>
+<text x="1228" y="466" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14.5" font-weight="400" fill="#5b6770" text-anchor="start"><tspan x="1228" dy="0">Subir por la escalera de cajas al este de la casa.</tspan></text>
+<polygon points="1200,522 1214,537 1200,552 1186,537" fill="#ffd45c" stroke="#a37400" stroke-width="2.5"/>
+<text x="1200" y="543" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="800" fill="#1f2933" text-anchor="middle"><tspan x="1200" dy="0">2</tspan></text>
+<text x="1228" y="538" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#1f2933" text-anchor="start"><tspan x="1228" dy="0">Bulbo (tubo de vacío)  (−44.2, −19)</tspan></text>
+<text x="1228" y="562" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14.5" font-weight="400" fill="#5b6770" text-anchor="start"><tspan x="1228" dy="0">Cobertizo de Skips; él «guarda de todo».</tspan></text>
+<polygon points="1200,618 1214,633 1200,648 1186,633" fill="#ffd45c" stroke="#a37400" stroke-width="2.5"/>
+<text x="1200" y="639" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="800" fill="#1f2933" text-anchor="middle"><tspan x="1200" dy="0">3</tspan></text>
+<text x="1228" y="634" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#1f2933" text-anchor="start"><tspan x="1228" dy="0">Adaptador de cable  (38.5, −14.8)</tspan></text>
+<text x="1228" y="658" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14.5" font-weight="400" fill="#5b6770" text-anchor="start"><tspan x="1228" dy="0">Remolque; Fantasmín lo deja caer al hablar con él.</tspan></text>
+<polygon points="1200,714 1214,729 1200,744 1186,729" fill="#ffd45c" stroke="#a37400" stroke-width="2.5"/>
+<text x="1200" y="735" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="800" fill="#1f2933" text-anchor="middle"><tspan x="1200" dy="0">4</tspan></text>
+<text x="1228" y="730" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#1f2933" text-anchor="start"><tspan x="1228" dy="0">Perilla de canales  (−30.2, −32.8)</tspan></text>
+<text x="1228" y="754" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14.5" font-weight="400" fill="#5b6770" text-anchor="start"><tspan x="1228" dy="0">Sobre la roca; hay que empujar la caja para alcanzarla.</tspan></text>
+<text x="1184" y="850" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#1f2933" text-anchor="start"><tspan x="1184" dy="0">Recorrido de la misión</tspan></text>
+<text x="1184" y="884" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#1f2933" text-anchor="start"><tspan x="1184" dy="0">0  Sala: la tele se descompuso.</tspan><tspan x="1184" dy="22.5">1  Pedir ayuda (3 pláticas): Skips, Papaleta, Musculoso,</tspan><tspan x="1184" dy="22.5">    Fantasmín y Benson.</tspan><tspan x="1184" dy="22.5">2  Ir a la tienda de Jimmy (0, 54) al otro lado de la calle.</tspan><tspan x="1184" dy="22.5">3  Conseguir las 4 partes.</tspan><tspan x="1184" dy="22.5">4  Armar la tele en la sala (cerca de (0, −6)).</tspan><tspan x="1184" dy="22.5">5  Quitar la pausa → Acto 3.</tspan></text>
+<text x="1184" y="1210" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13.5" font-weight="400" fill="#5b6770" text-anchor="start"><tspan x="1184" dy="0">Árboles, arbustos y pasto (InstancedMesh) no se dibujan aquí.</tspan></text></svg>
