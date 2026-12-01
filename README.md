@@ -66,7 +66,7 @@ Abrir `http://localhost:5173` en un navegador de escritorio con WebGL 2 y pulsar
 | ![Acto 2: el parque al atardecer](docs/documento/figuras/cap_parque_atardecer.png) | ![Acto 2: tele armada en blanco y negro](docs/documento/figuras/cap_tele_bn.png) |
 | ![Acto 3: El Martillo sale de la tele](docs/documento/figuras/cap_martillo_intro.png) | ![Acto 3: martillazo con onda expansiva](docs/documento/figuras/cap_martillazo.png) |
 
-Video de demostración: **[COMPLETAR: enlace al video]**
+Video de demostración: https://drive.google.com/drive/folders/1JawiNTeqcRgpZLe2D3rC3G7opdYcd2Yp?usp=sharing
 
 
 ## Créditos y atribución
